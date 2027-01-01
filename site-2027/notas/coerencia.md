@@ -1,0 +1,1 @@
+Datas ok (07 sex,09 dom,15 sáb,16 Pentecostes,20 qui,23 dom). Guias soma 117,2km não 115; OSM 119,2. 22/05 livre Madrid explícito. Orçamento grupos somam R$1 menos que viagem declarada nos dois níveis (arredondamento conversão); site calcula dos itens consistentemente. Equipamento eco/médio difere R$162 (bastões 25→50€ explica).
